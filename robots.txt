@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://dlsel160-code.github.io/sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://dlsel160-codegithubio.vercel.app/sitemap.xml
